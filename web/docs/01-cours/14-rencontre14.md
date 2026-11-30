@@ -9,15 +9,13 @@ Cette rencontre est consacrée à la **pratique et à la révision** avant l'exa
 
 Vous pourrez réaliser un **examen formatif** pour vous exercer sur les compétences vues en JavaScript, dans des situations différentes de celles de l'examen final. Vous pourrez ensuite **vous autocorriger** à l'aide du corrigé.
 
-:::info Documents à venir
-Le formatif et son corrigé seront ajoutés ici lorsqu'ils seront prêts. Les deux téléchargements ne sont pas encore disponibles.
-:::
-
 ## 1. Faire l'examen formatif
 
-**Examen formatif — ZIP étudiant : à venir**
+:::info 📥 Fichier à télécharger
+**[Télécharger `examen-formatif-z03.zip`](pathname:///files/rencontre14/examen-formatif-z03.zip)**
 
-Lorsque le fichier sera disponible :
+Enregistrez le ZIP dans votre dossier de travail, puis extrayez son contenu.
+:::
 
 1. Téléchargez le ZIP du formatif et extrayez son contenu.
 2. Ouvrez le fichier `index.html` pour accéder à l'accueil et aux modules.
@@ -26,7 +24,11 @@ Lorsque le fichier sera disponible :
 
 ## 2. Vous autocorriger
 
-**Corrigé du formatif — ZIP de correction : à venir**
+:::info 📥 Fichier à télécharger
+**[Télécharger `examen-formatif-z03-corrige.zip`](pathname:///files/rencontre14/examen-formatif-z03-corrige.zip)**
+
+Terminez le formatif avant de consulter le corrigé. Extrayez cette archive dans un autre dossier pour conserver votre travail.
+:::
 
 Une fois le formatif terminé, utilisez le corrigé pour comparer vos réponses, tester les exercices et identifier les notions à retravailler. Ne vous limitez pas à copier le code : cherchez à comprendre pourquoi une solution fonctionne.
 

@@ -190,11 +190,18 @@ Pour toute nouvelle ressource, noter au minimum :
 
 ## Examen formatif — Rencontre 14
 
-**État au 20 novembre 2026 :** structure de la page prête, documents en révision pédagogique. Ne rendre aucun lien actif avant validation et dépôt des ZIP correspondants.
+**État au 29 novembre 2026 : Prêt.** Les deux archives V2 transférées sont intégrées à la branche de la PR #39; les téléchargements distincts sont liés dans la page R14. Intégration à main et publication ultérieures.
 
 | Ressource | Emplacement prévu | Contenu | État |
 |---|---|---|---|
-| `examen-formatif-z03.zip` | `web/static/files/rencontre14/` | Archive étudiante de l'examen formatif final validé, sans solutions; accueil et navigation entre les modules | **À intégrer après validation** |
-| `examen-formatif-z03-corrige.zip` | `web/static/files/rencontre14/` | Corrigé destiné à l'autocorrection, conservé dans un ZIP distinct du matériel de départ | **À intégrer après validation** |
+| `examen-formatif-z03.zip` | `web/static/files/rencontre14/` | Archive étudiante de l'examen formatif final validé, sans solutions; accueil et navigation entre les modules | **Prêt** |
+| `examen-formatif-z03-corrige.zip` | `web/static/files/rencontre14/` | Corrigé destiné à l'autocorrection, conservé dans un ZIP distinct du matériel de départ | **Prêt** |
 
-Page : `web/docs/01-cours/14-rencontre14.md`. Lorsque les deux fichiers seront approuvés, les déposer à ces emplacements, vérifier leur contenu, leur intégrité et leur téléchargement, puis remplacer les mentions « à venir » par deux encadrés `📥 Fichier à télécharger` avec des liens `pathname:///files/rencontre14/...`.
+Page : `web/docs/01-cours/14-rencontre14.md`. Deux encadrés `📥 Fichier à télécharger` utilisent les liens `pathname:///files/rencontre14/...`. Le corrigé est à consulter après réalisation, dans un dossier séparé.
+
+Contenus vérifiés octet pour octet et CRC ZIP valides : 22 entrées étudiantes, 23 entrées corrigées. SHA-256 séquentiels des arbres transférés (chemin, NUL, contenu, NUL) :
+
+- Étudiant : `9e0ff0bdf0e5f0aae3f2da88d917dc37204e99b70534ec040f241422c095cef7`.
+- Corrigé : `9da9ae566bfec49171b497b559f66479a7cf572381f6c99c8d1ccb4aa7aa3fd1`.
+
+Point connu du paquet conservé à l’identique : le `LISEZ-MOI.txt` du corrigé reprend celui du matériel étudiant et annonce à tort « aucune solution dans cette archive »; `GUIDE_AUTOCORRECTION.md` décrit bien le corrigé V2.

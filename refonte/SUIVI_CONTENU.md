@@ -246,6 +246,6 @@ Les pages Docusaurus de laboratoire servent principalement au téléchargement d
 ## 2026-11-20 — Rencontre 14 : accueil du formatif
 
 - La rencontre 14 est intitulée **« Rencontre 14 — Examen formatif »** dans la page et la navigation. Elle conserve un temps possible de pratique, rattrapage et révision, sans nouvelle matière essentielle.
-- Deux emplacements distincts sont prévus : **ZIP étudiant** et **ZIP de corrigé pour autocorrection après réalisation**. Les documents restent en validation pédagogique, donc aucun ZIP n'est publié et aucun lien de téléchargement n'est actif.
+- Deux emplacements distincts sont prévus : **ZIP étudiant** et **ZIP de corrigé pour autocorrection après réalisation**. Au 29 novembre 2026, les deux archives V2 sont intégrées à la branche de la PR #39 avec deux liens de téléchargement actifs; elles sont prêtes à réviser avant intégration. Les octets transférés sont préservés et les SHA des arbres sont consignés dans `RESSOURCES_A_FOURNIR.md`.
 - La réservation de noms et d'emplacements des deux archives est décrite dans `refonte/RESSOURCES_A_FOURNIR.md`.
 - La rencontre 15 et l'examen sommatif ne sont pas modifiés.
