@@ -241,3 +241,11 @@ Les pages `04-labo5.md` et `05-labo6.md` restent dans le dépôt; seule la premi
 ## Convention de diffusion des laboratoires
 
 Les pages Docusaurus de laboratoire servent principalement au téléchargement du matériel. Les consignes détaillées restent dans les fichiers téléchargeables, sauf besoin pédagogique explicite de les publier aussi sur le site.
+
+
+## 2026-11-20 — Rencontre 14 : accueil du formatif
+
+- La rencontre 14 est intitulée **« Rencontre 14 — Examen formatif »** dans la page et la navigation. Elle conserve un temps possible de pratique, rattrapage et révision, sans nouvelle matière essentielle.
+- Deux emplacements distincts sont prévus : **ZIP étudiant** et **ZIP de corrigé pour autocorrection après réalisation**. Au 29 novembre 2026, les deux archives V2 sont intégrées à la branche de la PR #39 avec deux liens de téléchargement actifs; elles sont prêtes à réviser avant intégration. Les octets transférés sont préservés et les SHA des arbres sont consignés dans `RESSOURCES_A_FOURNIR.md`.
+- La réservation de noms et d'emplacements des deux archives est décrite dans `refonte/RESSOURCES_A_FOURNIR.md`.
+- La rencontre 15 et l'examen sommatif ne sont pas modifiés.
